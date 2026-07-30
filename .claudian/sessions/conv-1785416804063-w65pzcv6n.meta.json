@@ -1,0 +1,25 @@
+{
+  "id": "conv-1785416804063-w65pzcv6n",
+  "providerId": "claude",
+  "title": "hi",
+  "titleGenerationStatus": "failed",
+  "createdAt": 1785416804077,
+  "updatedAt": 1785416828651,
+  "lastResponseAt": 1785416828651,
+  "sessionId": "5db6b92e-983d-440d-91ea-6afff41fd0b8",
+  "selectedModel": "sonnet",
+  "providerState": {
+    "providerSessionId": "5db6b92e-983d-440d-91ea-6afff41fd0b8"
+  },
+  "currentNote": "Microsoft Azure/AZ-900 Prep/Introduction to Cloud Infrastructure - Describe cloud concepts.md",
+  "usage": {
+    "model": "sonnet",
+    "inputTokens": 0,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 0,
+    "contextWindow": 967000,
+    "contextWindowIsAuthoritative": true,
+    "contextTokens": 0,
+    "percentage": 0
+  }
+}

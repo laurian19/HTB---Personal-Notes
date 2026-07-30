@@ -136,4 +136,23 @@
 	
 2. [List with standard HTTP status codes](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status)
 	
-3. 
+
+---
+# [[Network Enumeration with Nmap]]
+
+
+1. [Host discovery strategies](https://nmap.org/book/host-discovery-strategies.html)
+	
+2. [Info about TTL returned by hosts based on OS](https://ostechnix.com/identify-operating-system-ttl-ping/)
+	
+3. [Port scanning techniques](https://nmap.org/book/man-port-scanning-techniques.html)
+	
+4. [Output formats](https://nmap.org/book/output.html)
+	
+5. [NSE and categories](https://nmap.org/nsedoc/index.html)
+	
+6. [Timing templates](https://nmap.org/book/performance-timing-templates.html)
+	
+7. [Timing and performance](https://nmap.org/book/man-performance.html)
+
+---
